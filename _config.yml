@@ -8,3 +8,5 @@ show_excerpts: true
 minima:
   date_format: "%Y년 %-m월 %-d일"
 author: "사각이"
+plugins:
+  - jekyll-sitemap
