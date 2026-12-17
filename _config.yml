@@ -3,4 +3,7 @@ description: "실속 골프용품·생활 아이템 비교 정리"
 theme: minima
 lang: ko
 url: "https://likedark79.github.io"
+timezone: Asia/Seoul
+date_format: "%Y년 %-m월 %-d일"
+show_excerpts: true
 author: "사각이"
