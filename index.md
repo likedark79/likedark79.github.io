@@ -1,19 +1,31 @@
 ---
 layout: page
-title: "최신 글"
+title: "사각이 골프·아이템 노트"
 ---
 
-<ul class="post-list">
-  {%- assign date_format = site.minima.date_format | default: "%Y년 %-m월 %-d일" -%}
-  {%- for post in site.posts -%}
-  <li>
-    <span class="post-meta">{{ post.date | date: date_format }}</span>
-    <h3>
-      <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-    </h3>
-    {%- if site.show_excerpts -%}
-      {{ post.excerpt }}
-    {%- endif -%}
-  </li>
-  {%- endfor -%}
-</ul>
+실속 골프용품과 생활 아이템을 직접 비교해 정리하는 블로그입니다. 겨울 라운드 준비물부터 가성비 거리측정기까지, 라운드 전에 챙기면 좋은 아이템을 순서대로 정리합니다.
+
+> 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+
+## 발행된 글
+
+### 1. 가성비 골프 거리측정기 추천 TOP 3 | 입문용부터 초경량까지 한눈에 비교
+- **요약:** 골프버디 GB 레이저 2S PRO, 캐디톡 큐브, 캐디톡 미니온2 3종의 무게·충전·방수·측정 거리와 가격대를 한눈에 비교했습니다.
+- **대상:** 첫 거리측정기를 찾는 입문자, 카트에서 동반자 거리까지 재는 분, 초경량을 원하는 분
+- **글 읽기:** [가성비 골프 거리측정기 추천 TOP 3]({{ '/golf/2026/12/18/golf-rangefinder-top3.html' | relative_url }})
+
+### 2. 겨울 이른 티오프 준비물 체크리스트 | 새벽 라운드 필수 방한템 10가지
+- **요약:** 핫팩·넥워머·귀마개·방한장갑·기모 이너·기모 팬츠 등 새벽 라운드에 챙길 방한 아이템 10가지를 카테고리별로 정리했습니다.
+- **대상:** 해 뜨기 전 새벽 티오프를 준비하는 골퍼
+- **글 읽기:** [겨울 이른 티오프 준비물 체크리스트]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }})
+
+### 3. 겨울 골프 복장 레이어링 가이드 | 기모 이너·기모 팬츠·넥워머 순서대로 입는 법
+- **요약:** 기모 이너 → 기모 팬츠·양말 → 넥워머·귀마개·방한장갑 순서로 겹쳐 입는 법과 기온별·예산별 조합을 정리했습니다.
+- **대상:** 겨울 라운드에서 옷을 어떻게 겹쳐 입을지 고민하는 골퍼
+- **글 읽기:** [겨울 골프 복장 레이어링 가이드]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }})
+
+## 본진 블로그
+
+최신 글과 업데이트는 **Blogger 본진 「사각이 골프·아이템 노트」**에 가장 먼저 올라갑니다. → [sagakgolf.blogspot.com](https://sagakgolf.blogspot.com/)
+
+이 페이지는 본진 글의 백업·미러입니다. 모든 글에는 쿠팡 파트너스 대가성 문구가 포함되어 있습니다.
