@@ -24,6 +24,11 @@ title: "사각이 골프·아이템 노트"
 - **대상:** 겨울 라운드에서 옷을 어떻게 겹쳐 입을지 고민하는 골퍼
 - **글 읽기:** [겨울 골프 복장 레이어링 가이드]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }})
 
+### 4. 거리측정기와 GPS 시계, 둘 중 하나만 산다면 | 레이저 거리측정기 vs 골프 GPS 워치
+- **요약:** 레이저 거리측정기와 GPS 골프 시계의 차이, 거리측정기 3종과 2026-12-20 확인 GPS 골프워치 5종(203,000~433,330원) 가격·선택 기준을 한눈에 비교했습니다.
+- **대상:** 거리측정기와 GPS 시계 중 하나를 고르려는 골퍼
+- **글 읽기:** [거리측정기와 GPS 시계, 둘 중 하나만 산다면]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }})
+
 ## 본진 블로그
 
 최신 글과 업데이트는 **Blogger 본진 「사각이 골프·아이템 노트」**에 가장 먼저 올라갑니다. → [sagakgolf.blogspot.com](https://sagakgolf.blogspot.com/)

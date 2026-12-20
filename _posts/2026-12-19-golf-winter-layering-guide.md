@@ -81,7 +81,18 @@ categories: golf
 - ⭐ **대표(양말)** [까스텔바작 여성용 골프 통파일 보온 쿠션 장목 양말 CSM-171, 블랙, 1개](https://link.coupang.com/a/jzIF9JapRk) — 9,800원 · 👉 **[가격 확인하기](https://link.coupang.com/a/jzIF9JapRk)**
 - ⭐ **대표(니삭스)** [까스텔바작 캐시미어 & 메리노울 골프 넌슬립 니삭스 CSW-244, 블랙, 1세트](https://link.coupang.com/a/jzIIDTCPVR) — 7,220원 · 👉 **[가격 확인하기](https://link.coupang.com/a/jzIIDTCPVR)**
 
-※ 남성용 보온 양말은 확인된 상품 링크가 생기는 대로 이 목록에 추가하겠습니다.
+**남성 보온 양말**
+
+- ⭐ **대표(남성 보온 양말)** [까스텔바작 남성용 골프 통파일 보온 쿠션 장목 양말 CSM-170, 250~280mm, 아이보리, 3개](https://link.coupang.com/a/jC2GlQKskS) — 가격은 링크에서 확인(2026-12-20 옵션 가격 미확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC2GlQKskS)**
+- [그리뉴얼 두꺼운 골프 스포츠 중목 양말 5켤레](https://link.coupang.com/a/jC2LEh86iy) — 13,900원(로켓배송·2026-12-20 확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC2LEh86iy)**
+- [남성 혹한기 통파일 기모 따뜻한 발열 방한 무지 시린발 양말](https://link.coupang.com/a/jC2VbNDMzY) — 5,080원(무료배송·2026-12-20 확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC2VbNDMzY)**
+
+**남성 스포츠 양말**
+
+- ⭐ **대표(남성 스포츠 양말)** [PGA투어 쿠션 압박 단목 스포츠 양말, 250~280mm, 화이트, 5개](https://link.coupang.com/a/jC1P0MphtI) — 12,800원(2026-12-20 확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC1P0MphtI)**
+- [풋조이 Techsof 투어 남성 골프양말 삭스 2세트, SPORT_WHITE_2세트](https://link.coupang.com/a/jC1SYbx6ce) — 19,490원(2026-12-20 확인, 1세트당 9,745원) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC1SYbx6ce)**
+- [데상트 남성 중목 스포츠양말 5켤레 러닝 골프 헬스](https://link.coupang.com/a/jC1XrdUpbM) — 18,900원(무료배송·2026-12-20 확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC1XrdUpbM)**
+- [까스텔바작 남성용 시그니처 스포츠 쿠션 단목 양말 3족 선물세트](https://link.coupang.com/a/jC12ByCTiD) — 15,900원(2026-12-20 확인) · 👉 **[가격 확인하기](https://link.coupang.com/a/jC12ByCTiD)**
 
 🙅 **이런 분께는 비추천:** 신발이 발에 꽉 차는 분은 두꺼운 보온 양말보다 얇은 발열 양말이 편합니다.
 

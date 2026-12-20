@@ -22,6 +22,10 @@ permalink: /golf/
 - **요약:** 기모 이너 → 기모 팬츠·양말 → 넥워머·귀마개·방한장갑 순서로 겹쳐 입는 법과 기온별·예산별 조합을 정리했습니다.
 - [글 읽기]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }})
 
+### 4. 거리측정기와 GPS 시계, 둘 중 하나만 산다면 | 레이저 거리측정기 vs 골프 GPS 워치
+- **요약:** 레이저 거리측정기와 GPS 골프 시계의 차이, 거리측정기 3종과 2026-12-20 확인 GPS 골프워치 5종(203,000~433,330원) 가격·선택 기준을 한눈에 비교했습니다.
+- [글 읽기]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }})
+
 ## 본진 블로그
 
 최신 글은 Blogger 본진 [sagakgolf.blogspot.com](https://sagakgolf.blogspot.com/)에 가장 먼저 올라갑니다.
