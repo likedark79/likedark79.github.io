@@ -26,6 +26,10 @@ permalink: /golf/
 - **요약:** 레이저 거리측정기와 GPS 골프 시계의 차이, 거리측정기 3종과 2026-12-20 확인 GPS 골프워치 5종(203,000~433,330원) 가격·선택 기준을 한눈에 비교했습니다.
 - [글 읽기]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }})
 
+### 5. 겨울 라운드 핫팩·방한장갑 실사용 순서 | 언제 어디에 붙이고 언제 끼는지
+- **요약:** 포켓형·발 부착형·깔창형 핫팩 6종과 방한장갑 4종·손등워머 2종·보온 텀블러 3종을 2026-12-20 확인 가격으로 정리하고, 출발 전부터 후반 홀까지 쓰는 순서를 안내했습니다.
+- [글 읽기]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }})
+
 ## 본진 블로그
 
 최신 글은 Blogger 본진 [sagakgolf.blogspot.com](https://sagakgolf.blogspot.com/)에 가장 먼저 올라갑니다.
