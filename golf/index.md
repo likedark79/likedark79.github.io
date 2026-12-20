@@ -30,6 +30,10 @@ permalink: /golf/
 - **요약:** 포켓형·발 부착형·깔창형 핫팩 6종과 방한장갑 4종·손등워머 2종·보온 텀블러 3종을 2026-12-20 확인 가격으로 정리하고, 출발 전부터 후반 홀까지 쓰는 순서를 안내했습니다.
 - [글 읽기]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }})
 
+### 6. 겨울 라운드 보온 텀블러·머그 9종 비교 | 237ml·350ml·500ml·1L·2L 용량별 선택 기준
+- **요약:** 보온 텀블러·머그 9종을 2026-12-20 확인 가격으로 모아 소형(237~355ml)·중형(473~500ml)·대용량(1~2L) 용량별로 비교하고, 상황·예산별 추천 조합을 정리했습니다.
+- [글 읽기]({{ '/golf/2026/12/20/golf-winter-tumbler-mug-compare.html' | relative_url }})
+
 ## 본진 블로그
 
 최신 글은 Blogger 본진 [sagakgolf.blogspot.com](https://sagakgolf.blogspot.com/)에 가장 먼저 올라갑니다.
