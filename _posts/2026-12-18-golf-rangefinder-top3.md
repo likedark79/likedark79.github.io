@@ -3,6 +3,7 @@ layout: post
 title: "가성비 골프 거리측정기 추천 TOP 3 | 입문용부터 초경량까지 한눈에 비교"
 date: 2026-12-18 00:25:00 +0900
 categories: golf
+canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-rangefinder-top3.html
 ---
 
 ![골프 거리측정기 추천]({{ '/assets/images/golf-rangefinder-thumbnail.png' | relative_url }})

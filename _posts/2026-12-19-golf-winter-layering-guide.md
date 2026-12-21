@@ -3,6 +3,7 @@ layout: post
 title: "겨울 골프 복장 레이어링 가이드 | 기모 이너·기모 팬츠·넥워머 순서대로 입는 법"
 date: 2026-12-19 07:35:00 +0900
 categories: golf
+canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-layering-guide.html
 ---
 
 ![겨울 골프 복장 레이어링 가이드]({{ '/assets/images/winter-layering-thumbnail.png' | relative_url }})

@@ -3,6 +3,7 @@ layout: post
 title: "겨울 이른 티오프 준비물 체크리스트 | 새벽 라운드 필수 방한템 10가지"
 date: 2026-12-18 14:40:00 +0900
 categories: golf
+canonical_url: https://sagakgolf.blogspot.com/2026/12/10.html
 ---
 
 ![겨울 이른 티오프 준비물 체크리스트]({{ '/assets/images/winter-teeoff-thumbnail.png' | relative_url }})
