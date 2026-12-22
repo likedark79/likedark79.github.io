@@ -12,7 +12,7 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-rangefinder-top3.html
 
 본진 글: [사각이 골프·아이템 노트 — 가성비 골프 거리측정기 추천 TOP 3](https://sagakgolf.blogspot.com/2026/12/golf-rangefinder-top3.html)
 
-💡 한 줄 결론: 첫 거리측정기라면 골프버디 GB 레이저 2S PRO(12만 원대), 카트에서 동반자 거리까지 재야 한다면 캐디톡 큐브(15만 원대), 가벼움이 최우선이면 캐디톡 미니온2(19만 원대)가 답입니다.
+💡 한 줄 결론: 첫 거리측정기라면 골프버디 GB 레이저 2S PRO(12만 원대 · 129,000원), 카트에서 동반자 거리까지 재야 한다면 캐디톡 큐브(15만 원대 · 156,620원), 가벼움이 최우선이면 캐디톡 미니온2(19만 원대 · 185,070~196,000원)가 답입니다.
 
 겨울 라운드나 다가오는 시즌 준비하면서 골프 거리측정기 새로 알아보시는 분들 많으시죠?
 처음 장만하시는 분부터 카트 이동이 잦은 분, 가벼운 휴대용을 찾는 분까지 많이 비교하시는 10만 원대~20만 원대 초반 인기 모델 3가지를 핵심 기능 위주로 정리해 봤습니다.
@@ -76,6 +76,6 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-rangefinder-top3.html
 
 📌 다음 글: [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) — 겨울 라운드 전에 꼭 챙길 방한템 10가지를 정리했습니다.
 
-🔗 관련 글: [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }}) — 어떤 옷을 어떤 순서로 겹쳐 입는지 정리한 글입니다.
+📚 **함께 보면 좋은 글:** [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) · [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }}) · [거리측정기와 GPS 시계, 둘 중 하나만 산다면 \| 레이저 거리측정기 vs 골프 GPS 워치]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }}) · [겨울 라운드 핫팩·방한장갑 실사용 순서 \| 언제 어디에 붙이고 언제 끼는지]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }}) · [겨울 라운드 보온 텀블러·머그 9종 비교 \| 237ml·350ml·500ml·1L·2L 용량별 선택 기준]({{ '/golf/2026/12/20/golf-winter-tumbler-mug-compare.html' | relative_url }}) · [겨울 라운드 스윙 보온 — 발열 조끼·패딩 베스트와 방한 모자·넥워머 조합]({{ '/golf/2026/12/21/golf-winter-swing-warmth.html' | relative_url }})
 
 #골프거리측정기 #골프거리측정기추천 #골프버디2SPRO #캐디톡큐브 #캐디톡미니온2 #가성비거리측정기 #골프용품추천
