@@ -68,14 +68,6 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-winter-swing-warmth.h
 
 ---
 
-## 🎁 진행 중인 쿠팡 이벤트 — 방한 아이템 세일
-
-[![방한 아이템 세일](https://likedark79.github.io/assets/images/event-winter-gear-sale-2026-12.jpg)](https://link.coupang.com/a/jFclvpt3ts)
-
-👉 니트 비니·목도리·방한장갑·스웨터처럼 겨울에 바로 쓰는 방한 아이템을 한자리에 모은 세일입니다. → [방한 아이템 세일 — 2026-12-27 마감](https://link.coupang.com/a/jFclvpt3ts)
-
----
-
 ## 4. 방한 모자 4종 — 비니·버킷햇 비교
 
 머리와 귀를 덮는 방한 모자입니다. 남성용 2종, 여성용 2종으로 나뉩니다.
@@ -157,14 +149,6 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-winter-swing-warmth.h
 - **프리미엄 (남성) — 310,350원**: 배터리 없이 간단하게 입는 아디다스골프 경량다운 스윙자켓을 가운데 겹으로 두고, 스노이힐 넥워머·풋조이 2WAY 비니를 더했습니다.
 
 ※ 위 합계는 2026-12-22 확인 가격(넥워머·기모 이너는 2026-12-20~24 확인 가격, 스노이힐은 2026-12-24 네이버 쇼핑 최저가 기준)을 단순 합산한 참고값이며, 옵션·배송비·가격 변동에 따라 달라질 수 있습니다. 발열 조끼는 상품명에 성별 표기가 없는 제품(브리사·K2)이라, 조합의 남성/여성 구분은 **기모 이너와 방한 모자 기준**입니다. 여성용으로 성별이 표기된 발열 조끼·경량 패딩 베스트가 이번 비교 제품에 없어 **프리미엄 여성 조합은 넣지 않았습니다**. K2 세이프티 에어리 발열조끼도 상품명에 성별 표기가 없어 조합에서는 제외했습니다.
-
----
-
-## 🎁 진행 중인 쿠팡 이벤트 — 연말스타일링 세일
-
-[![연말스타일링 세일](https://likedark79.github.io/assets/images/event-year-end-styling-sale-2026-12.jpg)](https://link.coupang.com/a/jFb0aLnhZI)
-
-👉 퍼 버킷햇·니트 가디건처럼 연말 분위기를 내는 겨울 스타일링 아이템을 모은 세일입니다. → [연말스타일링 세일 — 2026-12-27 마감](https://link.coupang.com/a/jFb0aLnhZI)
 
 ---
 

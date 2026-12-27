@@ -57,14 +57,6 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-winter-handwarmer-ear
 
 ---
 
-## 🎁 진행 중인 쿠팡 이벤트 — 방한 아이템 세일
-
-[![방한 아이템 세일](https://likedark79.github.io/assets/images/event-winter-gear-sale-2026-12.jpg)](https://link.coupang.com/a/jFclvpt3ts)
-
-👉 니트 비니·목도리·방한장갑·스웨터처럼 겨울에 바로 쓰는 방한 아이템을 한자리에 모은 세일입니다. → [방한 아이템 세일 — 2026-12-27 마감](https://link.coupang.com/a/jFclvpt3ts)
-
----
-
 ## 3. 귀마개·귀도리 2종 — 모자 안에 겹쳐 쓸 수 있는지
 
 확인된 귀마개는 테일러메이드 2종입니다. 하나는 귀도리형, 다른 하나는 메탈 T 장식이 들어간 T Heat입니다. 두 제품 모두 2026-12-23 로우차트 기준 쿠팡 현재가로 확인했습니다.
@@ -132,14 +124,6 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-winter-handwarmer-ear
 - **프리미엄 (여성) — 151,820원**: 까스텔바작 퍼 패딩 핸드워머에 T Heat 귀마개, 봄이네 랩스커트를 더한 구성입니다. 5개 조합 가운데 합계가 가장 높습니다.
 
 ※ 위 합계는 2026-12-21~23 확인 가격을 단순 합산한 참고값이며, 옵션·배송비·가격 변동에 따라 달라질 수 있습니다. 표준 (남성) 94,210원에는 볼빅 무릎담요 배송비 3,000원이 포함됐고, 나머지 조합은 확인된 배송비를 반영하지 않았습니다. 쿠팡 판매가가 확인되지 않은 엘르골프 핸드워머(약 55,240~63,360원)와 로로얄로이 랩스커트(약 45,000~75,000원)는 조합 합계에서 제외했습니다.
-
----
-
-## 🎁 진행 중인 쿠팡 이벤트 — 연말스타일링 세일
-
-[![연말스타일링 세일](https://likedark79.github.io/assets/images/event-year-end-styling-sale-2026-12.jpg)](https://link.coupang.com/a/jFb0aLnhZI)
-
-👉 퍼 버킷햇·니트 가디건처럼 연말 분위기를 내는 겨울 스타일링 아이템을 모은 세일입니다. → [연말스타일링 세일 — 2026-12-27 마감](https://link.coupang.com/a/jFb0aLnhZI)
 
 ---
 
