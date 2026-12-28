@@ -74,7 +74,7 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/golf-rangefinder-top3.html
 
 ※ 가격과 옵션은 시점에 따라 달라질 수 있으니 위 제품 상세내용에서 현재 판매가를 확인해 보세요!
 
-📌 다음 글: [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) — 겨울 라운드 전에 꼭 챙길 방한템 10가지를 정리했습니다.
+📌 **다음 글 예고:** 다음에는 다가오는 겨울 라운드를 다녀온 뒤, 겨울 준비물·레이어링·핫팩·스윙 보온·핸드워머 글과 연결되는 실사용 후기로 이어질 예정입니다. 라운드 일정과 구장이 정해지면 함께 정리해 업데이트하겠습니다. 그 전까지는 아래 함께 보면 좋은 글에서 라운드 준비를 확인해 보세요. → 이미 게시된 다음 편: [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) — 겨울 라운드 전에 꼭 챙길 방한템 10가지를 정리했습니다.
 
 📚 **함께 보면 좋은 글:** [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) · [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }}) · [거리측정기와 GPS 시계, 둘 중 하나만 산다면 \| 레이저 거리측정기 vs 골프 GPS 워치]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }}) · [겨울 라운드 핫팩·방한장갑 실사용 순서 \| 언제 어디에 붙이고 언제 끼는지]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }}) · [겨울 라운드 보온 텀블러·머그 9종 비교 \| 237ml·350ml·500ml·1L·2L 용량별 선택 기준]({{ '/golf/2026/12/20/golf-winter-tumbler-mug-compare.html' | relative_url }}) · [겨울 라운드 스윙 보온 — 발열 조끼·패딩 베스트와 방한 모자·넥워머 조합]({{ '/golf/2026/12/21/golf-winter-swing-warmth.html' | relative_url }}) · [겨울 라운드 핸드워머·귀마개·랩스커트 — 손·귀·무릎 남은 보온 액세서리 13종 비교]({{ '/golf/2026/12/24/golf-winter-handwarmer-earmuff-skirt.html' | relative_url }}) · [대구·경북 골프 조인에서 처음 만난 동반자와 편하게 치는 법 — 첫 라운드 에티켓·대화·비용 정리]({{ '/golf/2026/12/25/daegu-gyeongbuk-golf-join-etiquette.html' | relative_url }})
 
