@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "겨울 골프 핫팩, 150g vs 160g 뭐 살까? | 새벽 라운드 3종 비교"
-date: 2026-12-29 07:50:00 +0900
+date: 2026-12-29 07:40:00 +0900
 categories: golf
 canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-pick.html
 ---
