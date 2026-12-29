@@ -14,6 +14,8 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-p
 
 새벽 티오프 때 손이 시려 핫팩을 찾아보면 150g·160g·깔창형이 나란히 있습니다. 겨울 라운드 준비물 중 가장 먼저 떨어지는 것도 핫팩이죠. 2026-12-20 확인 가격으로 딱 3종만 골라 비교했습니다.
 
+핫팩 6종 전체와 쓰는 순서가 궁금하면 [겨울 라운드 핫팩·방한장갑 실사용 순서]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }})에서 확인하고, 150g vs 160g만 빨리 정하려면 이 글이면 됩니다.
+
 ### 3종 한눈에 비교 (2026-12-20 확인 가격)
 
 | 제품 | 무게·매수 | 가격 | 개당 | 추천 상황 |
@@ -22,11 +24,13 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-p
 | 하루온 포켓형 150g | 150g × 30개 | 17,550원 | 585원 | 무난한 밸런스 |
 | 불곰하사 깔창핫팩 260mm | 260mm × 10개 | 7,860원 | 786원 | 새벽 발 보온 |
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 오늘 가격 보기 →</a></p>
+개당 422원인데 발열 지속시간 표기는 어떻게 돼 있는지, 150g과 뭐가 다른지 궁금하다면 →
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 오늘 가격 보기 →</a></p>
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 상세내용 확인하기 →</a></p>
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 오늘 가격 보기 →</a></p>
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 상세내용 확인하기 →</a></p>
+
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 260mm 추가 정보 확인하기 →</a></p>
 
 ### 한 줄 평
 
@@ -74,11 +78,13 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-p
 
 ### 다시 고르기 — 3종 링크
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 가격·후기 보기 →</a></p>
+한 철에 몇 번 나갈지, 라운드 후반 교체용 여분까지 챙기려면 →
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 가격·후기 보기 →</a></p>
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 상세내용 확인하기 →</a></p>
 
-<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 가격·후기 보기 →</a></p>
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 상세내용 확인하기 →</a></p>
+
+<p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 260mm 추가 정보 확인하기 →</a></p>
 
 **관련 글:** [겨울 라운드 핫팩·방한장갑 실사용 순서 \| 언제 어디에 붙이고 언제 끼는지]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }}) · [겨울 이른 티오프 준비물 체크리스트 — 새벽 라운드 필수 방한템 10가지]({{ '/golf/2026/12/18/golf-winter-teeoff-checklist.html' | relative_url }}) · [대구·경북 골프 조인에서 처음 만난 동반자와 편하게 치는 법 — 첫 라운드 에티켓·대화·비용 정리]({{ '/golf/2026/12/25/daegu-gyeongbuk-golf-join-etiquette.html' | relative_url }})
 

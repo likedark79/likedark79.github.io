@@ -41,6 +41,8 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/10.html
 
 겨울 라운드에서 가장 먼저 소진되는 게 핫팩입니다. 한 묶음 사서 가방·카트 앞주머니·옷 주머니에 나눠 넣어 두세요.
 
+핫팩 150g과 160g 중 뭘 살지 고민된다면 [겨울 골프 핫팩, 150g vs 160g 뭐 살까? — 새벽 라운드 3종 비교]({{ '/golf/2026/12/29/winter-golf-hotpack-3way-pick.html' | relative_url }})에서 개당 가격으로 3종만 압축해 비교했습니다.
+
 - ⭐ **대표** 하루온 포켓형 손난로 핫팩 150g, 30개 — 17,550원 (개당 585원). 150g 30개 구성이 한 철에 얼마나 쓰는지 궁금하다면 → [하루온 포켓형 손난로 핫팩 150g 30개 상세내용 확인하기](https://link.coupang.com/a/jzHUpti4PI)
 - **하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개** — 12,660원 (개당 422원). 개당 422원이면 대표 제품(개당 585원)보다 얼마나 싼지 궁금하다면 → [하루온 군인핫팩 160g 30개 상세내용 확인하기](https://link.coupang.com/a/jzHXqAwkzA)
 - **웰리아즈 대용량 포켓용 군용 160g 핫팩, 50개** — 31,500원 (개당 630원). 50개 대용량 묶음을 개당 630원으로 사면 한 철 넉넉한지 궁금하다면 → [웰리아즈 대용량 핫팩 50개 상세내용 확인하기](https://link.coupang.com/a/jzHV1vDMAu)
@@ -186,7 +188,7 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/10.html
 
 가격과 옵션은 시점에 따라 달라질 수 있으니 위 제품 상세내용에서 현재 판매가를 확인해 보세요.
 
-📚 **함께 보면 좋은 글:** [가성비 골프 거리측정기 추천 TOP 3 — 입문용부터 초경량까지 한눈에 비교]({{ '/golf/2026/12/18/golf-rangefinder-top3.html' | relative_url }}) · [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }}) · [거리측정기와 GPS 시계, 둘 중 하나만 산다면 \| 레이저 거리측정기 vs 골프 GPS 워치]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }}) · [겨울 라운드 핫팩·방한장갑 실사용 순서 \| 언제 어디에 붙이고 언제 끼는지]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }}) · [겨울 라운드 보온 텀블러·머그 9종 비교 \| 237ml·350ml·500ml·1L·2L 용량별 선택 기준]({{ '/golf/2026/12/20/golf-winter-tumbler-mug-compare.html' | relative_url }}) · [겨울 라운드 스윙 보온 — 발열 조끼·패딩 베스트와 방한 모자·넥워머 조합]({{ '/golf/2026/12/21/golf-winter-swing-warmth.html' | relative_url }}) · [겨울 라운드 핸드워머·귀마개·랩스커트 — 손·귀·무릎 남은 보온 액세서리 13종 비교]({{ '/golf/2026/12/24/golf-winter-handwarmer-earmuff-skirt.html' | relative_url }}) · [대구·경북 골프 조인에서 처음 만난 동반자와 편하게 치는 법 — 첫 라운드 에티켓·대화·비용 정리]({{ '/golf/2026/12/25/daegu-gyeongbuk-golf-join-etiquette.html' | relative_url }})
+📚 **함께 보면 좋은 글:** [가성비 골프 거리측정기 추천 TOP 3 — 입문용부터 초경량까지 한눈에 비교]({{ '/golf/2026/12/18/golf-rangefinder-top3.html' | relative_url }}) · [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }}) · [거리측정기와 GPS 시계, 둘 중 하나만 산다면 \| 레이저 거리측정기 vs 골프 GPS 워치]({{ '/golf/2026/12/20/golf-rangefinder-vs-gps-watch.html' | relative_url }}) · [겨울 라운드 핫팩·방한장갑 실사용 순서 \| 언제 어디에 붙이고 언제 끼는지]({{ '/golf/2026/12/20/golf-winter-hotpack-gloves.html' | relative_url }}) · [겨울 라운드 보온 텀블러·머그 9종 비교 \| 237ml·350ml·500ml·1L·2L 용량별 선택 기준]({{ '/golf/2026/12/20/golf-winter-tumbler-mug-compare.html' | relative_url }}) · [겨울 라운드 스윙 보온 — 발열 조끼·패딩 베스트와 방한 모자·넥워머 조합]({{ '/golf/2026/12/21/golf-winter-swing-warmth.html' | relative_url }}) · [겨울 라운드 핸드워머·귀마개·랩스커트 — 손·귀·무릎 남은 보온 액세서리 13종 비교]({{ '/golf/2026/12/24/golf-winter-handwarmer-earmuff-skirt.html' | relative_url }}) · [대구·경북 골프 조인에서 처음 만난 동반자와 편하게 치는 법 — 첫 라운드 에티켓·대화·비용 정리]({{ '/golf/2026/12/25/daegu-gyeongbuk-golf-join-etiquette.html' | relative_url }}) · [겨울 골프 핫팩, 150g vs 160g 뭐 살까? — 새벽 라운드 3종 비교]({{ '/golf/2026/12/29/winter-golf-hotpack-3way-pick.html' | relative_url }})
 
 📌 **다음 글 예고:** 다음에는 다가오는 겨울 라운드를 다녀온 뒤, 겨울 준비물·레이어링·핫팩·스윙 보온·핸드워머 글과 연결되는 실사용 후기로 이어질 예정입니다. 라운드 일정과 구장이 정해지면 함께 정리해 업데이트하겠습니다. 그 전까지는 아래 함께 보면 좋은 글에서 라운드 준비를 확인해 보세요. → 이미 게시된 다음 편: [겨울 골프 복장 레이어링 가이드 — 기모 이너·기모 팬츠·넥워머 순서대로 입는 법]({{ '/golf/2026/12/19/golf-winter-layering-guide.html' | relative_url }})
 
