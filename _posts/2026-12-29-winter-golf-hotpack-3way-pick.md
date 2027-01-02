@@ -24,11 +24,15 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-p
 | 하루온 포켓형 150g | 150g × 30개 | 17,550원 | 585원 | 무난한 밸런스 |
 | 불곰하사 깔창핫팩 260mm | 260mm × 10개 | 7,860원 | 786원 | 새벽 발 보온 |
 
-개당 422원인데 발열 지속시간 표기는 어떻게 돼 있는지, 150g과 뭐가 다른지 궁금하다면 →
+개당 422원인데 발열 지속시간 표기가 150g과 어떻게 다른지 궁금하다면 →
 
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 상세내용 확인하기 →</a></p>
 
+표준 크기라 주머니에 넣기 편한지, 30개 구성 옵션은 같은지 보려면 →
+
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 상세내용 확인하기 →</a></p>
+
+260mm가 내 골프화 사이즈에 맞는지, 양말 위에 붙이는 방식인지 확인하려면 →
 
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 260mm 추가 정보 확인하기 →</a></p>
 
@@ -78,11 +82,15 @@ canonical_url: https://sagakgolf.blogspot.com/2026/12/winter-golf-hotpack-3way-p
 
 ### 다시 고르기 — 3종 링크
 
-한 철에 몇 번 나갈지, 라운드 후반 교체용 여분까지 챙기려면 →
+자주 나가서 개당 가격부터 낮추고 싶다면 →
 
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHXqAwkzA" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#1a3a6b; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 군인핫팩 160g 상세내용 확인하기 →</a></p>
 
+무난한 밸런스로 고르고 싶다면 →
+
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jzHUpti4PI" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#e65c00; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">하루온 포켓형 150g 상세내용 확인하기 →</a></p>
+
+새벽 라운드에 발 보온을 더하려면 →
 
 <p style="margin:14px 0; text-align:center;"><a href="https://link.coupang.com/a/jC6mIXMIhM" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; border-radius:10px; background-color:#c62828; color:#ffffff; font-weight:bold; font-size:16px; line-height:1.4; text-decoration:none;">불곰하사 깔창핫팩 260mm 추가 정보 확인하기 →</a></p>
 
